@@ -29,7 +29,7 @@ reading the full recipe, and saving favorites on the device. Recipe data comes f
 ## How to run
 
 ```
-git clone https://github.com/<username>/mobile-app-final-2024891081.git
+git clone https://github.com/itsmedipesh008-bot/mobile-app-final-2024891081.git
 cd mobile-app-final-2024891081
 flutter pub get
 flutter run
@@ -63,6 +63,6 @@ lib/
 
 ## Screenshots
 
-| Home | Meal detail | Favorites |
-|---|---|---|
-| ![Home](screenshots/home.png) | ![Detail](screenshots/detail.png) | ![Favorites](screenshots/favorites.png) |
+| Home | Meal detail | Favorites | About |
+|---|---|---|---|
+| ![Home](screenshots/home.jpg) | ![Meal detail](screenshots/detail.jpg) | ![Favorites](screenshots/favorites.jpg) | ![About](screenshots/about.jpg) |
