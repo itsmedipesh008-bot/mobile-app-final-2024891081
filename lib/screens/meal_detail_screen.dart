@@ -116,7 +116,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
           width: double.infinity,
           fit: BoxFit.cover,
           errorBuilder: (context, error, stackTrace) =>
-              const SizedBox(height: 250, child: Icon(Icons.image, size: 64)),
+              const SizedBox(height: 250, child: Icon(Icons.broken_image, size: 64)),
         ),
         Padding(
           padding: const EdgeInsets.all(16),

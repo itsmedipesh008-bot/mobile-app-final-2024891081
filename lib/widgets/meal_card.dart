@@ -27,7 +27,7 @@ class MealCard extends StatelessWidget {
             // If the image cannot load (no internet), show an icon
             // instead of an error.
             errorBuilder: (context, error, stackTrace) =>
-                const SizedBox(width: 64, height: 64, child: Icon(Icons.image)),
+                const SizedBox(width: 64, height: 64, child: Icon(Icons.broken_image)),
           ),
         ),
         title: Text(meal.name),
